@@ -1,0 +1,23 @@
+[
+  {
+    "iconUrl": "https://extend.seedr.cc/public/icon.png",
+    "fileHash": "sha256-2d3f2007813733c0ffb1df5d0763f1c35f24b38d952cbda08b7ce4aa166c98ea",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/mecdeen/seedr-cloudstream-repo",
+    "fileSize": 53768,
+    "status": 3,
+    "language": "en",
+    "authors": [
+      "mecdeen"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 3,
+    "internalName": "SeedrCloudStream",
+    "description": "Stream your personal Seedr cloud library (movies & series). Requires setup: open the extension settings and paste your personal Seedr Stremio addon URL.",
+    "url": "https://raw.githubusercontent.com/mecdeen/seedr-cloudstream-repo/main/SeedrCloudStream-v3.cs3",
+    "name": "SeedrCloudStream"
+  }
+]
