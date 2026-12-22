@@ -1,0 +1,8 @@
+{
+    "name": "Seedr CloudStream",
+    "description": "CloudStream extension for a personal Seedr cloud library (via the Seedr Stremio addon).",
+    "manifestVersion": 1,
+    "pluginLists": [
+        "https://raw.githubusercontent.com/mecdeen/seedr-cloudstream-repo/main/plugins.json"
+    ]
+}
